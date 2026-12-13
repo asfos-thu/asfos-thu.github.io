@@ -15,14 +15,13 @@
   <meta property="og:image" content="https://asfos-thu.github.io/assets/avatar.jpg?v=2">
   <meta property="og:image:alt" content="伍思霖">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script defer src="site.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#about">跳到正文</a>
   <header class="site-nav">
-    <nav class="container nav-container" aria-label="主导航">
-      <a href="#about" class="nav-brand" aria-label="伍思霖，首页">SW<span>.</span></a>
+    <nav class="container" aria-label="主导航">
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">关于我</a></li>
         <li><a href="#research">研究</a></li>
@@ -33,21 +32,18 @@
         <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5.4 5.2 5.4 13.8 0 19-5.4-5.2-5.4-13.8 0-19Z"/></svg>
         English
       </a>
-      <button class="nav-toggle" aria-label="菜单" aria-controls="nav-links" aria-expanded="false" hidden>
-        <span></span><span></span>
-      </button>
     </nav>
   </header>
 
-  <main class="container">
-    <section class="hero" id="about" aria-labelledby="name">
-      <h1 id="name">伍思霖 <span lang="en">Silin Wu</span></h1>
+  <main class="container" id="about">
+    <header class="profile">
       <img class="avatar" src="assets/avatar.jpg?v=2" width="1279" height="1706" alt="伍思霖" fetchpriority="high">
-      <div class="bio">
-        <p>我是<a href="https://www.wyc.tsinghua.edu.cn/">清华大学未央书院</a> <span>2025 级本科生</span>，攻读<span>数理基础科学</span>与<span>软件工程双学位</span>，预计于 <time datetime="2029">2029 年</time>毕业。</p>
-        <p>自 2026 年 10 月起，我在<a href="https://galbot.com/">银河通用</a>担任<span>科研实习生</span>，跟随<span>弋力老师</span>研究人形机器人的运动控制。</p>
+      <div class="identity">
+        <h1 id="name">伍思霖 <span lang="en">Silin Wu</span></h1>
+        <p>未央书院本科生</p>
+        <p><a href="https://www.tsinghua.edu.cn/">清华大学</a></p>
       </div>
-      <div class="hero-links">
+      <div class="contacts">
         <a href="mailto:wsl25@mails.tsinghua.edu.cn">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></svg>
           wsl25@mails.tsinghua.edu.cn
@@ -61,23 +57,29 @@
           博客 <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-    </section>
+    </header>
 
-    <section class="row" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">研究兴趣</h2>
-      <p class="interests">我的研究方向是具身智能。<span>我尤其关注</span>如何结合<span>模仿学习</span>与<span>强化学习</span>，实现人形机器人的全身控制。</p>
-    </section>
+    <div class="content">
+      <section class="intro" aria-labelledby="about-title">
+        <h2 id="about-title">关于我</h2>
+        <p>我是<a href="https://www.wyc.tsinghua.edu.cn/">清华大学未央书院</a> 2025 级本科生，攻读数理基础科学与软件工程双学位。</p>
+        <p>自 <time datetime="2026-10">2026 年 10 月</time>起，我在<a href="https://galbot.com/">银河通用</a>担任科研实习生，跟随弋力老师研究具身智能。</p>
+      </section>
 
-    <section class="row" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">教育背景</h2>
-      <div class="entries">
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">研究兴趣</h2>
+        <p>我研究<strong>人形机器人的全身控制</strong>，尤其关注如何结合模仿学习与强化学习，让机器人在高速越障时协调四肢的动作。</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">教育背景</h2>
         <article>
           <div class="entry">
             <h3><a href="https://www.tsinghua.edu.cn/">清华大学</a></h3>
             <p class="date"><time datetime="2025-08">2025 年 8 月</time>至今</p>
           </div>
-          <p class="meta">未央书院 <span aria-hidden="true">·</span> 数理基础科学与软件工程双学位</p>
-          <p class="meta">GPA <strong>4.0/4.0</strong></p>
+          <p class="meta degrees"><span>未央书院</span> <span aria-hidden="true">·</span> <span>数理基础科学与软件工程双学位</span></p>
+          <p class="meta academic"><span>预计 <time datetime="2029">2029 年</time>毕业</span> <span aria-hidden="true">·</span> <span>GPA <strong>4.0/4.0</strong></span></p>
         </article>
         <article>
           <div class="entry">
@@ -86,29 +88,28 @@
           </div>
           <p class="meta">早培班</p>
         </article>
-      </div>
-    </section>
+      </section>
 
-    <section class="row" id="honors" aria-labelledby="honors-title">
-      <h2 id="honors-title">荣誉奖项</h2>
-      <div class="entries">
+      <section id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">荣誉与奖项</h2>
         <article>
           <div class="entry">
-            <h3>全国中学生物理竞赛</h3>
+            <h3>全国中学生物理竞赛（CPhO）</h3>
             <p class="date">2022 至 2024 年</p>
           </div>
-          <p class="meta">全国决赛金牌（一等奖）</p>
+          <p class="meta">曾获全国决赛<strong>金牌</strong>（一等奖）</p>
         </article>
         <article>
           <div class="entry">
-            <h3>清华大学“马约翰杯”</h3>
+            <h3>清华大学“马约翰杯”男子足球赛</h3>
             <p class="date"><time datetime="2026-04">2026 年 4 月</time></p>
           </div>
-          <p class="meta">男子足球甲级赛亚军 <span aria-hidden="true">·</span> 未央书院代表队</p>
+          <p class="meta">代表未央书院获<strong>甲级亚军</strong></p>
         </article>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
+
   <footer class="container">
     <small>© <span id="footer-year">2026</span> 伍思霖</small>
     <a href="#about">回到顶部 <span aria-hidden="true">↑</span></a>

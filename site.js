@@ -1,35 +1,8 @@
 const menu = document.getElementById("nav-links");
-const toggle = document.querySelector(".nav-toggle");
 const language = document.querySelector(".language");
 const links = [...menu.querySelectorAll("a")];
 const sections = links.map(link => document.getElementById(link.hash.slice(1)));
 const header = document.querySelector(".site-nav");
-
-toggle.hidden = false;
-menu.classList.add("enhanced");
-
-function setMenu(open) {
-  menu.classList.toggle("open", open);
-  toggle.setAttribute("aria-expanded", String(open));
-}
-
-toggle.addEventListener("click", event => {
-  const opening = !menu.classList.contains("open");
-  setMenu(opening);
-  if (opening && event.detail === 0) links[0].focus();
-});
-document.addEventListener("click", event => {
-  if (!toggle.contains(event.target)) setMenu(false);
-});
-document.addEventListener("focusin", event => {
-  if (!header.contains(event.target)) setMenu(false);
-});
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && menu.classList.contains("open")) {
-    setMenu(false);
-    toggle.focus();
-  }
-});
 
 // Several sections can share the same final scroll position on a tall screen.
 function markSection() {

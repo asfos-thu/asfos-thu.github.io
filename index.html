@@ -15,14 +15,13 @@
   <meta property="og:image" content="https://asfos-thu.github.io/assets/avatar.jpg?v=2">
   <meta property="og:image:alt" content="Silin Wu">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script defer src="site.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
   <header class="site-nav">
-    <nav class="container nav-container" aria-label="Main navigation">
-      <a href="#about" class="nav-brand" aria-label="Silin Wu, home">SW<span>.</span></a>
+    <nav class="container" aria-label="Main navigation">
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
@@ -33,21 +32,18 @@
         <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5.4 5.2 5.4 13.8 0 19-5.4-5.2-5.4-13.8 0-19Z"/></svg>
         中文
       </a>
-      <button class="nav-toggle" aria-label="Menu" aria-controls="nav-links" aria-expanded="false" hidden>
-        <span></span><span></span>
-      </button>
     </nav>
   </header>
 
-  <main class="container">
-    <section class="hero" id="about" aria-labelledby="name">
-      <h1 id="name">Silin Wu <span lang="zh-Hans">伍思霖</span></h1>
+  <main class="container" id="about">
+    <header class="profile">
       <img class="avatar" src="assets/avatar.jpg?v=2" width="1279" height="1706" alt="Silin Wu" fetchpriority="high">
-      <div class="bio">
-        <p>I am an undergraduate at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>’s <a href="https://www.wyc.tsinghua.edu.cn/">Weiyang College</a>, where I study mathematics, physics, and software engineering. I expect to graduate in <time datetime="2029">2029</time>.</p>
-        <p>Since October 2026, I have been a research intern at&nbsp;<a href="https://galbot.com/">Galbot</a>, where I work with Yi Li on humanoid robot learning.</p>
+      <div class="identity">
+        <h1 id="name">Silin Wu <span lang="zh-Hans">伍思霖</span></h1>
+        <p>Undergraduate Student</p>
+        <p><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></p>
       </div>
-      <div class="hero-links">
+      <div class="contacts">
         <a href="mailto:wsl25@mails.tsinghua.edu.cn">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></svg>
           wsl25@mails.tsinghua.edu.cn
@@ -61,54 +57,59 @@
           Blog <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-    </section>
+    </header>
 
-    <section class="row" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research</h2>
-      <p class="interests">My research focuses on embodied AI. I am particularly interested in combining imitation learning and reinforcement learning for whole-body control of humanoid robots.</p>
-    </section>
+    <div class="content">
+      <section class="intro" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>I’m an undergraduate at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>’s <a href="https://www.wyc.tsinghua.edu.cn/">Weiyang College</a>, where I study mathematics, physics, and software engineering.</p>
+        <p>I’ve been a research intern at <a href="https://galbot.com/">Galbot</a> since <time datetime="2026-10">October 2026</time>, working with Yi&nbsp;Li on embodied AI.</p>
+      </section>
 
-    <section class="row" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="entries">
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research interests</h2>
+        <p>My research focuses on <strong>whole-body control for humanoid robots</strong>. I’m interested in how imitation and reinforcement learning can help them clear obstacles at speed.</p>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
         <article>
           <div class="entry">
             <h3><a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></h3>
             <p class="date"><time datetime="2025-08">Aug 2025</time> – Present</p>
           </div>
           <p class="meta degrees"><span>B.S. in Mathematics and Physics</span> <span aria-hidden="true">·</span> <span>B.Eng. in Software Engineering</span></p>
-          <p class="meta">GPA <strong>4.0/4.0</strong></p>
+          <p class="meta academic"><span>Expected graduation in <time datetime="2029">2029</time></span> <span aria-hidden="true">·</span> <span>GPA <strong>4.0/4.0</strong></span></p>
         </article>
         <article>
           <div class="entry">
-            <h3><a href="https://www.rdfz.cn/">The High School Affiliated to Renmin University of China (RDFZ)</a></h3>
+            <h3><a href="https://www.rdfz.cn/">High School Affiliated to Renmin University of China (RDFZ)</a></h3>
             <p class="date"><time datetime="2018-09">Sep 2018</time> – <time datetime="2025-07">Jul 2025</time></p>
           </div>
           <p class="meta">Early Development Experimental Program for Gifted Children</p>
         </article>
-      </div>
-    </section>
+      </section>
 
-    <section class="row" id="honors" aria-labelledby="honors-title">
-      <h2 id="honors-title">Honors</h2>
-      <div class="entries">
+      <section id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">Honors &amp; awards</h2>
         <article>
           <div class="entry">
             <h3>Chinese Physics Olympiad (CPhO)</h3>
             <p class="date">2022 – 2024</p>
           </div>
-          <p class="meta">Gold medal (first prize) at the national final</p>
+          <p class="meta">Awards include a <strong>gold medal</strong> (first prize) at the national final.</p>
         </article>
         <article>
           <div class="entry">
             <h3>Tsinghua University Ma Yuehan Cup</h3>
             <p class="date"><time datetime="2026-04">Apr 2026</time></p>
           </div>
-          <p class="meta">Runner-up in Division A men’s football, representing Weiyang College</p>
+          <p class="meta"><strong>Runner-up</strong> in Division A men’s football with the Weiyang College team</p>
         </article>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
+
   <footer class="container">
     <small>© <span id="footer-year">2026</span> Silin Wu</small>
     <a href="#about">Back to top <span aria-hidden="true">↑</span></a>

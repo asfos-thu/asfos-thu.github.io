@@ -7,7 +7,7 @@ GitHub Pages serves the root of `main` directly. Both pages work without a build
 ## Editing
 
 - Keep [index.html](index.html) and [zh.html](zh.html) in sync. Matching section IDs let readers switch languages without losing their place.
-- Edit [styles.css](styles.css) for typography and layout. [site.js](site.js) handles the mobile menu and section navigation.
+- Edit [styles.css](styles.css) for typography and layout. [site.js](site.js) highlights the current section and keeps the language link in sync with it.
 - Replace [assets/avatar.jpg](assets/avatar.jpg) to change the profile photo. Update the image dimensions and alt text on both pages.
 - Open either HTML file to preview it locally. The [blog](https://github.com/asfos-thu/blog) is maintained separately.
 
