@@ -225,7 +225,6 @@ html:lang(zh) .contacts a:first-child { letter-spacing: -.01em; }
   h2 { font-size: 1.65rem; margin-bottom: .65rem; }
   html:lang(zh) h2 { font-size: 1.35rem; }
   section + section { margin-top: 1.8rem; }
-  .honors { font-size: .94rem; }
   .academic, .degrees { column-gap: .45em; }
 }
 
@@ -233,7 +232,7 @@ html:lang(zh) .contacts a:first-child { letter-spacing: -.01em; }
   nav { font-size: .81rem; }
   .nav-links { gap: 1.1rem; }
   .language { font-size: .82rem; gap: .25rem; }
-  .entry { flex-direction: column; gap: .14rem; align-items: stretch; }
+  .entry:not(.meta) { flex-direction: column; gap: .14rem; align-items: stretch; }
   .date { font-size: .815rem; }
   .meta { margin-top: .1rem; }
   article + article { margin-top: 1.1rem; }
